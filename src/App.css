@@ -1,0 +1,30 @@
+#root {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: #f3f5fa;
+  font-family:
+    Open Sans,
+    sans-serif;
+}
+
+.main {
+  margin-top: 24px;
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  gap: 24px;
+  padding-bottom: 84px;
+}
+
+.main__left-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 317px;
+}
+
+.main__right-section {
+  flex: 1;
+  max-width: 659px;
+}
